@@ -1,7 +1,5 @@
 # ========== BASE IMAGE ==========
-FROM pytorch/pytorch:2.4.0-cpu
-
-
+FROM python:3.11-slim
 
 # Disable Python buffering for logs
 ENV PYTHONUNBUFFERED=1

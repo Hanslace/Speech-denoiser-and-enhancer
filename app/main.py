@@ -16,6 +16,8 @@ warnings.filterwarnings("ignore", module="df")
 warnings.filterwarnings("ignore", module="df.enhance")
 warnings.filterwarnings("ignore", module="speechbrain")
 
+
+os.chdir(os.path.join(os.path.dirname(__file__), "audio_examples"))
 # --------------------------
 # Optional Imports (graceful)
 # --------------------------
