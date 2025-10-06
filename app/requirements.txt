@@ -1,0 +1,7 @@
+librosa==0.11.0
+soundfile==0.13.1
+numpy==1.26.4
+ffmpeg-python==0.2.0
+speechbrain==1.0.3
+DeepFilterNet==0.5.6
+noisereduce==3.0.3
